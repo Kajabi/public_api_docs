@@ -1,0 +1,11 @@
+---
+title: "Autenticación"
+---
+
+El endpoint `/v1/oauth/token` admite el tipo de concesión `client_credentials` (OAuth 2) para solicitar un `access_token`.
+
+Para ello necesitas tu `client_id` y tu `client_secret`, disponibles en la página de configuración de la [API pública](https://app.kajabi.com/admin/settings/public_api) del panel de Kajabi.
+
+- Puedes crear claves de API de usuario personalizadas con permisos específicos.
+- Haz clic en el botón "Create User API Key", introduce un nombre (por ejemplo, "Mi proyecto"), selecciona el usuario y los permisos, y haz clic en "Create".
+- Por motivos de seguridad, puedes eliminar ("Delete") o rotar ("Rotate") las credenciales de la API en cualquier momento, lo que invalidará todos los tokens de acceso concedidos con esas credenciales.
