@@ -28,85 +28,95 @@
   },
   "favicon": "/images/1.0-Kajabi-Icon-Light-512h.png",
   "navigation": {
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Videos & Webinars",
-          "icon": "presentation-screen",
-          "href": "https://www.kajabi.com/learn"
-        },
-        {
-          "anchor": "Updates",
-          "icon": "newspaper",
-          "href": "https://kajabi.com/updates"
-        },
-        {
-          "anchor": "Community",
-          "icon": "users",
-          "href": "https://university.mykajabi.com/products/communities/v2/khc/home"
-        },
-        {
-          "anchor": "Feedback",
-          "icon": "megaphone",
-          "href": "https://feedback.kajabi.com"
-        },
-        {
-          "anchor": "Status",
-          "icon": "monitor-waveform",
-          "href": "https://status.kajabi.com/"
-        }
-      ]
-    },
-    "tabs": [
+    "languages": [
       {
-        "tab": "API Reference",
-        "openapi": "openapi.yaml",
-        "groups": [
+        "language": "en",
+        "default": true,
+        "tabs": [
           {
-            "group": "Getting Started",
-            "pages": [
-              "api-reference/introduction",
-              "api-reference/authentication"
+            "tab": "API Reference",
+            "openapi": "openapi.yaml",
+            "groups": [
+              {
+                "group": "Getting Started",
+                "pages": [
+                  "api-reference/introduction",
+                  "api-reference/authentication"
+                ]
+              },
+              {
+                "group": "Guides",
+                "pages": [
+                  "api-reference/member-activity"
+                ]
+              },
+              {
+                "group": "API Changelog",
+                "pages": [
+                  "changelog"
+                ]
+              }
             ]
           },
           {
-            "group": "Guides",
+            "tab": "Documentation",
+            "hidden": true,
             "pages": [
-              "api-reference/member-activity"
+              "documentation/introduction",
+              {
+                "group": "Products",
+                "icon": "cube",
+                "pages": [
+                  "documentation/products/Create-a-course-paywall"
+                ]
+              },
+              {
+                "group": "API & Integrations",
+                "icon": "plug",
+                "pages": [
+                  "documentation/api-integrations/using-kajabis-public-api"
+                ]
+              },
+              {
+                "group": "Resources",
+                "icon": "screwdriver-wrench",
+                "pages": [
+                  "documentation/resources/contact-kajabi-support"
+                ]
+              }
             ]
           }
         ]
       },
       {
-        "tab": "API Changelog",
-        "pages": [
-          "changelog"
-        ]
-      },
-      {
-        "tab": "Documentation",
-        "hidden": true,
-        "pages": [
-          "documentation/introduction",
+        "language": "es",
+        "tabs": [
           {
-            "group": "Products",
-            "icon": "cube",
-            "pages": [
-              "documentation/products/Create-a-course-paywall"
-            ]
-          },
-          {
-            "group": "API & Integrations",
-            "icon": "plug",
-            "pages": [
-              "documentation/api-integrations/using-kajabis-public-api"
-            ]
-          },
-          {
-            "group": "Resources",
-            "icon": "screwdriver-wrench",
-            "pages": [
-              "documentation/resources/contact-kajabi-support"
+            "tab": "Referencia de API",
+            "openapi": {
+              "source": "openapi.yaml",
+              "directory": "es/api-reference"
+            },
+            "groups": [
+              {
+                "group": "Primeros pasos",
+                "pages": [
+                  "es/api-reference/introduction",
+                  "es/api-reference/authentication"
+                ]
+              },
+              {
+                "group": "Guides",
+                "pages": [
+                  "es/api-reference/member-activity"
+                ]
+              },
+              {
+                "group": "API Changelog",
+                "pages": [
+                  "es/changelog"
+                ]
+              }
             ]
           }
         ]
@@ -184,7 +194,7 @@
             "href": "https://www.kajabi.com/policies/terms"
           },
           {
-            "label": "Privacy Settings",
+            "label": "Your Privacy Choices",
             "href": "https://app.enzuzo.com/policies/data/2d55c7b2-a93a-11f0-abf3-7b54768b55c1"
           }
         ]
